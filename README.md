@@ -23,12 +23,12 @@ ________________________________________________________________________________
  - Анализ требований
  - Тест-дизайн
 ### Инструменты:
- - Postman
- - Swagger
- - SQL
- - Android Studio
- - Chrome DevTools
- - Charles Proxy
+[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://swagger.io/)
+[![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)](https://developer.android.com/studio)
+[![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/devtools/)
+[![Charles Proxy](https://img.shields.io/badge/Charles%20Proxy-8A2BE2?style=for-the-badge)](https://www.charlesproxy.com/)
 ## 📚 Сейчас изучаю
 Продвинутый SQL: аналитика данных и работа с базой данных.
 
